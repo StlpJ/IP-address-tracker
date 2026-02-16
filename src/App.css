@@ -1,0 +1,36 @@
+@import url('https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&family=Share+Tech+Mono&display=swap');
+
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0rem;
+  text-align: center;
+}
+
+.app{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-family: "Rubik";
+  background-image: url(../public/pattern-bg-desktop.png);
+  ;
+}
+
+h1{
+font-family: "Rubik";
+font-size: 40px;
+font-weight: 400;
+color: white;
+}
+
+.app-info{
+  position:relative;
+  z-index: 100000;
+  margin-bottom: -90px;
+}
+
+.app-map{
+  width:100%;
+}
+

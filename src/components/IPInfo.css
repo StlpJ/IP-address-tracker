@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&family=Share+Tech+Mono&display=swap');
+
+.ipinfo-results{
+background-color: white;
+  border-radius: 15px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+  padding: 2rem;
+  max-width: 1000px;
+  width: 90%;
+  margin: 0 auto;
+  font-family: "Rubik";
+  display: flex;             
+  justify-content: space-between;
+  align-items: flex-start;
+  text-align: left;
+}
+
+.ipinfo-info-item{
+  flex: 1; 
+  padding: 0 50px;
+  border-right: 1px solid #95949467;
+}
+
+.ipinfo-info-item:last-child {
+  border-right: none;
+}
+
+.ipinfo-label {
+  display: block;
+  color: #969696;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 5px; 
+  margin-bottom: 10px; /* Espace sous le titre */
+  text-transform: uppercase;
+}
+
+.ipinfo-value {
+  color: #2b2b2b;
+  font-size: 1.5rem;
+  font-weight: 500;
+  margin: 0;
+  line-height: 1.2
+}
